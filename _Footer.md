@@ -1,0 +1,1 @@
+Come chat with us at **[discord.jaims.dev](https://discord.jaims.dev)**! You can receive support in my discord above or in the **[issues](https://github.com/Jaimss/mcutils/issues)** tab!
