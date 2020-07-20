@@ -78,5 +78,6 @@ println(60.toTimeFormatted()) // prints {years=0, months=0, weeks=0, days=0, hou
 println(1029323421.toTimeFormatted()) // prints {years=32, months=7, weeks=3, days=2, hours=11, minutes=10, seconds=21}
 println(1029323421.toTimeFormatted()[Times.MINUTES]) // prints 10
 ```
-For getting the Times, it is an enum to make it easy and eliminate potential bugs that could occur with strings for example. The enum can be found [here](https://github.com/Jaimss/mcutils/blob/cbf43a82913850121f7605eef82a4a57f06308a8/common/src/main/kotlin/dev/jaims/mcutils/Common.kt#L68-L79)
+For getting the Times, it is an enum to make it easy and eliminate potential bugs that could occur with strings for example. The enum can be found [here](https://github.com/Jaimss/mcutils/blob/cbf43a82913850121f7605eef82a4a57f06308a8/common/src/main/kotlin/dev/jaims/mcutils/Common.kt#L68-L79).
+
 This will let you turn seconds into a formatted time string really easily, or convert a number to a roman numeral for levels or something. Just a few things I have found useful over my time making plugins so I added them.
