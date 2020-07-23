@@ -27,6 +27,8 @@ class MyPlugin : JavaPlugin() {
         log("This is a message to console!")
         log("This is a warning in console", Severity.WARNING)
         log("This is an error in console", Severity.ERROR)
+        register(ListenerClass()) // register a listener
+        register(CommandClass(), "commandName") // registers a command (you have to add it to the plugin.yml)
     }
 
 }
