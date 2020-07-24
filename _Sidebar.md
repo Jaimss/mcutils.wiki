@@ -1,3 +1,4 @@
 - **[Home](https://github.com/Jaimss/Jaims-Utils/wiki)**
   - **[Including mcutils](https://github.com/Jaimss/mcutils/wiki/Including-mcutils)**
   - **[Examples](https://github.com/Jaimss/mcutils/wiki/Examples)**
+    - **[Java Usage](https://github.com/Jaimss/mcutils/wiki/Java-Usage)**
