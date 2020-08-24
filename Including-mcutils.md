@@ -4,25 +4,45 @@
     - `bungee` for Bungeecord Development
     - `bukkit` for Bukkit Development
 
-One easy way to include this in your project is to use [jitpack](https://jitpack.io/#Jaimss/mcutils). You can simply navigate to the **releases** tab and select the latest from above.
-
-Alternatively you can download the latest [package](https://github.com/Jaimss/mcutils/packages) or the latest [release](https://github.com/Jaimss/mcutils/releases/latest) and install it to your maven local repository with the following command `./gradlew publishToMavenLocal`. Then you can add it as a dependency like below:
-###### Gradle (build.gradle)
+### Gradle
+###### For Releases (will be fine in most cases):
 ```gradle
 repositories {
-    mavenLocal()
-}
-dependencies {
-    implementation 'dev.jaims.mcutils:{platform}:{version}'
+    maven { url 'https://repo.jaims.dev/repository/maven-releases/' }
 }
 ```
-###### Maven (pom.xml)
+###### For Snapshots (If you need to use experimental features for some reason):
+```gradle
+repositories {
+    maven { url 'https://repo.jaims.dev/repository/maven-snapshots/' }
+}
+```
+###### Finally, add the dependency.
+```gradle
+dependencies {
+    implementation 'dev.jaims.mcutils:PLATFORM:VERSION'
+}
+```
+### Maven
+###### For Releases (will be fine in most cases):
 ```xml
-<dependencies>
-    <dependency>
-        <groupId>dev.jaims.mcutils</groupId>
-        <artifactId>{platform}</artifactId>
-        <version>{version}</version>
-    </dependency>
-</dependencies>
+<repository>
+  <id>jaims-releases</id>
+  <url>https://repo.jaims.dev/repository/maven-releases/</url>
+</repository>
+```
+###### For Snapshots(if you need to use experimental features):
+```xml
+<repository>
+  <id>jaims-releases</id>
+  <url>https://repo.jaims.dev/repository/maven-snapshots/</url>
+</repository>
+```
+###### Finally, add the dependency:
+```xml
+<dependency>
+    <groupId>dev.jaims.mcutils</groupId>
+    <artifactId>PLATFORM</artifactId>
+    <version>VERSION</version>
+</dependency>
 ```
